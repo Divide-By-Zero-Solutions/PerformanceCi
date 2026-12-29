@@ -96,7 +96,7 @@ public sealed class PerfEvaluatorTests
     private static PerfMeasurement ByName(PerfMeasurement[] ms, string name)
     {
         var found = ms.FirstOrDefault(m => m.Name == name);
-        Assert.NotNull(found);
+        Assert.NotEqual(default(PerfMeasurement), found);
         Assert.Equal(name, found.Name);
         return found;
     }
